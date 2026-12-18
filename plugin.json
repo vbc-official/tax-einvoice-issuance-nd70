@@ -1,0 +1,17 @@
+{
+  "name": "tax-einvoice-issuance-nd70",
+  "displayName": "Kiểm soát thời điểm lập Hóa đơn điện tử chuẩn Nghị định 70/2025/NĐ-CP",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tax-einvoice-issuance-nd70",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm soát thời điểm lập Hóa đơn điện tử chuẩn Nghị định 70/2025/NĐ-CP - Kiểm soát đúng thời điểm lập hóa đơn điện tử (HĐĐT), nội dung bắt buộc trên hóa đơn | AI Skill Thuế 2026",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill tax-einvoice-issuance-nd70 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho tax-einvoice-issuance-nd70"
+  ]
+}
